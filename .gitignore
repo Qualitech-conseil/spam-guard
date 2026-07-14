@@ -1,0 +1,4 @@
+node_modules/
+*.log
+# dist/ is committed on purpose: consumers install this as a git dependency
+# with no build step (no `prepare`), so the compiled output must be tracked.

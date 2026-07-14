@@ -1,0 +1,28 @@
+{
+  "name": "@qualitech/spam-guard",
+  "version": "1.0.0",
+  "description": "One anti-signup-fraud shield for the whole fleet: disposable-email blocklist, IP blacklist, honeypot, Gmail dot-stuffing, suspicious UA, per-IP rate-limit, optional AbuseIPDB + hCaptcha.",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "disposable-email-domains": "1.0.62"
+  },
+  "peerDependencies": {
+    "express": ">=4"
+  },
+  "peerDependenciesMeta": {
+    "express": { "optional": true }
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.11.0",
+    "typescript": "^5.4.0"
+  }
+}
